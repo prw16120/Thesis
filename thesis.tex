@@ -1,0 +1,22 @@
+\documentclass[11pt]{cnu_thesis}    % 10pt, 11pt, or 12pt font
+\include{thesiscommands}            % Your info in file thesiscommands.tex
+\begin{document}                    % Start of document
+\blankpage                          % Required blank page
+\makeAbstract                       % Inserts the abstract
+\makeTitlePage                      % Inserts the title page
+\pagenumbering{roman}               % Makes page numbering small roman numerals
+\makeCopyright                      % Insert copyright
+\makeDedication                     % Insert dedication
+\makeAcknowledgements               % Insert acknowledgement
+\makeTableOfContents                % Auto generate ToC
+\makeListOfTables                   % Auto generate LoT
+\makeListOfFigures                  % Auto generate LoF
+\pagenumbering{arabic}              % Makes page numbering back to normal numbers
+\setcounter{page}{1}                % Resets the page numbers
+\doublespacing                      % Applies double spacing to the document
+\includeChapters                    % Includes your chapters from the commands file
+\appendix                           % All chapters after this are now appendices
+\includeAppendices                  % Includes\end{appendices} your appendicies
+\makeBibliography                   % Include Bibliography
+\blankpage                          % Required blank page
+\end{document}                      % End
